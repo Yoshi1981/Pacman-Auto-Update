@@ -21,11 +21,11 @@
 
 # Timing Settings
 MAX_INACTIVITY=300000   # MiliSeconds   - The system will be updated after this time AFK
-UPDATE_COOLDOWN=10800   # Seconds       - Delay to start checking again after an update
-CHECK_COOLDOWN=60       # Seconds       - Delay from a inactivity verification to another
+UPDATE_COOLDOWN=36000   # Seconds       - Delay to start checking again after an update
+CHECK_COOLDOWN=70       # Seconds       - Delay from a inactivity verification to another
 
 # You can use another package manager too...
-UPDATE_COMMAND=(sudo pacman -Syu --noconfirm)
+UPDATE_COMMAND=(sudo pacman -Syyu --noconfirm)
 
 
 
