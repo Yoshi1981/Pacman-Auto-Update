@@ -3,7 +3,7 @@
 ### _Simple script to automatically update pacman packages when AFK_
 
 The Pacman Auto Update script automates the [`pacman`](https://wiki.archlinux.org/title/Pacman) update process by periodically checking for updates during idle periods.
-By default, the service detects inactivity after 5 minutes and triggers a system update using the `sudo pacman -Syu` command.
+By default, the service detects inactivity after 5 minutes and triggers a system update using the `sudo pacman -Syyu` command.
 
 Users can customize the idle detection threshold, update cooldown period, and inactivity verification interval according to their preferences and system requirements.
 This ensures that the system remains up-to-date while minimizing disruptions to user activities.  
